@@ -69,6 +69,7 @@ binds {
     Mod+Up { focus-workspace-up; }
     Mod+WheelScrollDown cooldown-ms=150 { focus-workspace-down; }
     Mod+WheelScrollUp cooldown-ms=150 { focus-workspace-up; }
+    Ctrl+Shift+F hotkey-overlay-title="Center Column" { center-column; }
     Mod+BracketLeft { consume-or-expel-window-left; }
     Mod+BracketRight { consume-or-expel-window-right; }
     Mod+Ctrl+C { center-visible-columns; }
@@ -128,7 +129,7 @@ binds {
     Mod+E repeat=false hotkey-overlay-title="Luciole File Mananger: open" { spawn "luciole"; }
     Mod+Return hotkey-overlay-title="Open Terminal" { spawn "kitty"; }
     Mod+space hotkey-overlay-title="vicinae toggle" repeat=false { spawn "vicinae" "toggle"; }
-    XF86TouchpadToggle repeat=false allow-when-locked=true { spawn "niri" "msg" "action" "toggle-touchpad"; }
+    XF86TouchpadToggle allow-when-locked=true repeat=false { spawn "niri" "msg" "action" "toggle-touchpad"; }
     Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
     Mod+O repeat=false { toggle-overview; }
     Mod+Tab repeat=false { toggle-overview; }

@@ -4,6 +4,7 @@
 // @id=wr_1794022635501877589 @name=zen
 window-rule {
     match app-id="^zen$"
+    open-floating false
     open-maximized true
 }
 
@@ -81,6 +82,82 @@ window-rule {
 // @id=wr_1795722242688349031 @name=zenlesszonezero.exe
 window-rule {
     match app-id="^zenlesszonezero.exe$"
+}
+
+// @id=wr_1795882765091145055 @name=limusic-app
+window-rule {
+    match app-id="^limusic-app$"
+    open-maximized true
+}
+
+// @id=wr_1796035022446090085 @name=io.github.billsecond.mailcraft
+window-rule {
+    match app-id="^io.github.billsecond.mailcraft$"
+    open-maximized true
+}
+
+// @id=wr_1796106207025081667 @name=ai.storyteller.wordcraft
+window-rule {
+    match app-id="^ai.storyteller.wordcraft$"
+    open-maximized true
+}
+
+// @id=wr_1796179807033766712 @name=winboat-⚙️ Windows Explorer
+window-rule {
+    match app-id="^winboat-⚙️ Windows Explorer$"
+    open-floating true
+}
+
+// @id=wr_1796180692139763325 @name=winboat-File Explorer
+window-rule {
+    match app-id="^winboat-File Explorer$"
+    open-floating true
+}
+
+// @id=wr_1796458496306147587 @name=org.opencomic.app
+window-rule {
+    match app-id="^org.opencomic.app$"
+    open-maximized true
+}
+
+// @id=wr_1796536816144164403 @name=com.github.iwalton3.jellyfin-mpv-shim
+window-rule {
+    match app-id="^com.github.iwalton3.jellyfin-mpv-shim$"
+    open-maximized true
+}
+
+// @id=wr_1796667716723127015 @name=steam
+window-rule {
+    match app-id="^steam$"
+    open-maximized true
+}
+
+// @id=wr_1796668109531875267 @name=dev.noctalia.luciole
+window-rule {
+    match app-id="^dev.noctalia.luciole$"
+}
+
+// @id=wr_1796891304868460712 @name=dev.duxlabs.shell
+window-rule {
+    match app-id="^dev.duxlabs.shell$"
+    open-maximized true
+}
+
+// @id=wr_1796891884742758223 @name=steam_app_3233386227
+window-rule {
+    match app-id="^steam_app_3233386227$"
+    open-floating true
+}
+
+// @id=wr_1797218897252768099 @name=helium
+window-rule {
+    match app-id="^helium$"
+    open-maximized true
+}
+
+// @id=wr_1797225708362537471 @name=steam_app_0
+window-rule {
+    match app-id="^steam_app_0$"
 }
 
 // @id=dms-window-opaque @name=DMS Window Opaque
